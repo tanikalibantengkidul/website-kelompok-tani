@@ -1,0 +1,4 @@
+# Aturan header untuk Cloudflare Pages.
+# Data JSON selalu dicek ulang supaya perubahan dari CMS langsung terlihat.
+/data/*
+  Cache-Control: no-cache

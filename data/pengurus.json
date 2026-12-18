@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "nama": "Bapak Slamet Riyadi", "jabatan": "Ketua", "foto": "images/uploads/ketua.svg" },
+    { "nama": "Ibu Sri Wahyuni", "jabatan": "Sekretaris", "foto": "images/uploads/avatar-2.svg" },
+    { "nama": "Bapak Joko Susilo", "jabatan": "Bendahara", "foto": "images/uploads/avatar-3.svg" },
+    { "nama": "Ibu Siti Aminah", "jabatan": "Koordinator Produksi", "foto": "images/uploads/avatar-4.svg" }
+  ]
+}

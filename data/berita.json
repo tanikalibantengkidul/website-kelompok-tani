@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "judul": "Panen Raya Bayam Bersama Warga",
+      "tanggal": "2026-12-10",
+      "kategori": "Panen",
+      "ringkasan": "Kelompok tani memanen lebih dari 300 ikat bayam dalam satu pagi dan langsung dipasarkan ke warga sekitar.",
+      "sampul": "images/uploads/kegiatan-1.svg",
+      "tampil": true,
+      "body": "Pagi itu kebun bersama ramai oleh anggota kelompok tani dan warga yang ikut membantu panen. Lebih dari **300 ikat bayam** berhasil dipanen dan sebagian besar langsung terjual ke warga sekitar.\n\nHasil penjualan masuk ke kas kelompok untuk membeli bibit dan pupuk musim tanam berikutnya."
+    },
+    {
+      "judul": "Pelatihan Membuat Kompos dari Sampah Dapur",
+      "tanggal": "2026-11-22",
+      "kategori": "Pelatihan",
+      "ringkasan": "Bersama penyuluh pertanian, anggota belajar mengolah sampah organik rumah tangga menjadi kompos siap pakai.",
+      "sampul": "images/uploads/kegiatan-2.svg",
+      "tampil": true,
+      "body": "Pelatihan ini diikuti anggota kelompok tani dan ibu-ibu warga. Peserta belajar memilah sampah organik, mencampur bahan, hingga merawat kompos sampai matang.\n\nKe depan, kompos hasil pelatihan akan dipakai di kebun bersama dan sebagian dijual."
+    },
+    {
+      "judul": "Rumah Bibit Baru Siap Melayani Warga",
+      "tanggal": "2026-11-05",
+      "kategori": "Kegiatan",
+      "ringkasan": "Rumah bibit kini mampu menyemai ribuan bibit sayur dan cabai setiap bulan untuk anggota dan warga.",
+      "sampul": "images/uploads/kegiatan-3.svg",
+      "tampil": true,
+      "body": "Dengan dukungan berbagai pihak, kelompok tani kini memiliki rumah bibit sendiri. Warga yang ingin berkebun di rumah bisa membeli bibit siap tanam dengan harga terjangkau."
+    }
+  ]
+}

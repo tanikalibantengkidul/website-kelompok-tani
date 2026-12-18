@@ -1,0 +1,193 @@
+# Konfigurasi panel admin Pages CMS (https://app.pagescms.org)
+# File ini menentukan bagian website apa saja yang bisa diedit pengurus.
+
+media:
+  input: images/uploads
+  output: images/uploads
+  extensions: [jpg, jpeg, png, webp, svg]
+  rename: safe
+
+content:
+  # ---------------------------------------------------------------
+  - name: hasil-tani
+    label: Hasil Tani (Katalog)
+    type: file
+    path: data/produk.json
+    fields:
+      - name: items
+        label: Daftar produk
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {fields.nama} – {fields.harga}'
+        fields:
+          - { name: nama, label: Nama produk, type: string, required: true }
+          - name: kategori
+            label: Kategori
+            type: select
+            options:
+              values: [Sayuran, Buah, Bibit, Olahan, Lainnya]
+          - { name: harga, label: Harga, type: string, description: 'Contoh: Rp5.000' }
+          - { name: satuan, label: Satuan, type: string, description: 'Contoh: ikat, kg, polybag' }
+          - { name: musim, label: Musim panen, type: string, default: Sepanjang tahun }
+          - { name: deskripsi, label: Deskripsi singkat, type: text }
+          - { name: gambar, label: Foto produk, type: image }
+          - { name: tersedia, label: Stok tersedia, type: boolean, default: true }
+          - { name: unggulan, label: Tampilkan di beranda, type: boolean, default: false }
+
+  # ---------------------------------------------------------------
+  - name: berita
+    label: Berita & Kegiatan
+    type: file
+    path: data/berita.json
+    fields:
+      - name: items
+        label: Daftar berita
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.tanggal} – {fields.judul}'
+        fields:
+          - { name: judul, label: Judul, type: string, required: true }
+          - { name: tanggal, label: Tanggal, type: date, required: true }
+          - name: kategori
+            label: Kategori
+            type: select
+            options:
+              values: [Kegiatan, Panen, Pelatihan, Pengumuman]
+          - { name: ringkasan, label: Ringkasan (1–2 kalimat), type: text }
+          - { name: sampul, label: Foto sampul, type: image }
+          - { name: tampil, label: Tampilkan di website, type: boolean, default: true }
+          - { name: body, label: Isi berita, type: rich-text }
+
+  # ---------------------------------------------------------------
+  - name: galeri
+    label: Galeri Foto
+    type: file
+    path: data/galeri.json
+    fields:
+      - name: items
+        label: Foto
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{index}. {fields.judul}'
+        fields:
+          - { name: gambar, label: Foto, type: image }
+          - { name: judul, label: 'Judul kegiatan (misal: Panen bayam bersama)', type: string }
+          - { name: deskripsi, label: 'Deskripsi singkat (1–2 kalimat)', type: text }
+
+  # ---------------------------------------------------------------
+  - name: pengurus
+    label: Pengurus
+    type: file
+    path: data/pengurus.json
+    fields:
+      - name: items
+        label: Daftar pengurus
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.jabatan}: {fields.nama}'
+        fields:
+          - { name: nama, label: Nama, type: string }
+          - { name: jabatan, label: Jabatan, type: string }
+          - { name: foto, label: Foto, type: image }
+
+  # ---------------------------------------------------------------
+  - name: mitra
+    label: Mitra & Pendukung
+    type: file
+    path: data/mitra.json
+    fields:
+      - { name: jumlahLainnya, label: 'Kotak "mitra lainnya" (misal +12, kosongkan untuk sembunyikan)', type: string }
+      - name: items
+        label: Mitra
+        type: object
+        list: true
+        fields:
+          - { name: nama, label: Nama mitra, type: string }
+          - { name: logo, label: Logo (boleh kosong), type: image }
+          - { name: link, label: Link website (boleh kosong), type: string }
+
+  # ---------------------------------------------------------------
+  - name: profil
+    label: Profil & Kontak
+    type: file
+    path: data/site.json
+    fields:
+      - { name: nama, label: Nama kelompok, type: string }
+      - { name: jenis, label: 'Jenis (misal: Kelompok Tani / KWT)', type: string }
+      - { name: tagline, label: Slogan singkat, type: string }
+      - { name: logo, label: Logo, type: image }
+      - { name: alamat, label: Alamat, type: text }
+      - { name: email, label: Email, type: string }
+      - { name: whatsapp, label: 'Nomor WhatsApp (format 628xxx, tanpa + dan spasi)', type: string }
+      - { name: jamLayanan, label: Jam layanan, type: string }
+      - { name: mapsEmbed, label: 'Link embed Google Maps (Bagikan → Sematkan peta → ambil isi src)', type: string }
+      - name: sosmed
+        label: Media sosial (kosongkan jika tidak ada)
+        type: object
+        fields:
+          - { name: instagram, type: string }
+          - { name: facebook, type: string }
+          - { name: tiktok, type: string }
+          - { name: youtube, type: string }
+      - name: hero
+        label: Bagian atas (hero)
+        type: object
+        fields:
+          - { name: judul, label: Judul besar, type: string }
+          - { name: deskripsi, label: Deskripsi, type: text }
+          - { name: gambar, label: Foto latar, type: image }
+          - { name: tombol, label: Teks tombol, type: string }
+      - name: keunggulan
+        label: Kartu keunggulan (4 buah)
+        type: object
+        list: { min: 1, max: 4 }
+        fields:
+          - { name: judul, type: string }
+          - { name: deskripsi, type: text }
+          - name: ikon
+            type: select
+            options:
+              values: [sprout, leaf, basket, users, droplet, sun, tractor, shield]
+      - name: sambutan
+        label: Kutipan ketua
+        type: object
+        fields:
+          - { name: nama, type: string }
+          - { name: jabatan, type: string }
+          - { name: kutipan, type: text }
+          - { name: foto, type: image }
+      - name: tentang
+        label: Tentang kami
+        type: object
+        fields:
+          - { name: judul, type: string }
+          - { name: deskripsi, type: text }
+          - { name: visi, type: text }
+          - { name: misi, type: string, list: true }
+          - { name: gambar, label: Foto besar, type: image }
+          - { name: gambar1, label: Foto kecil 1, type: image }
+          - { name: gambar2, label: Foto kecil 2, type: image }
+      - name: statistik
+        label: Angka statistik (4 buah)
+        type: object
+        list: { min: 4, max: 4 }
+        fields:
+          - { name: angka, type: string }
+          - { name: label, type: string }
+      - name: cta
+        label: Ajakan pesan (banner hijau)
+        type: object
+        fields:
+          - { name: judul, type: string }
+          - { name: deskripsi, type: text }
+          - { name: tombol, type: string }
+          - { name: gambarKiri, label: Foto kiri, type: image }
+          - { name: gambarKanan, label: Foto kanan, type: image }

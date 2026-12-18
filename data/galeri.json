@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "gambar": "images/uploads/kegiatan-1.svg", "judul": "Panen bayam bersama", "deskripsi": "Anggota kelompok memanen bayam dari kebun bersama untuk dijual ke warga sekitar." },
+    { "gambar": "images/uploads/kegiatan-2.svg", "judul": "Pelatihan pembuatan kompos", "deskripsi": "Belajar mengolah sampah dapur dan daun kering menjadi pupuk kompos." },
+    { "gambar": "images/uploads/kegiatan-3.svg", "judul": "Rumah bibit kelompok", "deskripsi": "Tempat menyemai bibit sayur dan cabai sebelum dipindah ke kebun." },
+    { "gambar": "images/uploads/kebun-1.svg", "judul": "Kebun sayur warga", "deskripsi": "Lahan kebun yang dirawat bersama oleh warga RW 03." }
+  ]
+}

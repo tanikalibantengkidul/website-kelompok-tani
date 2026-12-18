@@ -1,0 +1,61 @@
+{
+  "nama": "Tunas Harapan",
+  "jenis": "Kelompok Tani",
+  "tagline": "Hasil tani segar langsung dari kebun warga",
+  "logo": "images/uploads/logo.svg",
+  "alamat": "Jl. Contoh No. 12, Kalibanteng Kidul, Semarang Barat, Kota Semarang",
+  "email": "kelompoktani.tunasharapan@gmail.com",
+  "whatsapp": "6281234567890",
+  "jamLayanan": "Senin – Sabtu, 07.00 – 16.00 WIB",
+  "mapsEmbed": "https://www.google.com/maps?q=Kalibanteng+Kidul,+Semarang+Barat&output=embed",
+  "sosmed": {
+    "instagram": "https://instagram.com/",
+    "facebook": "https://facebook.com/",
+    "tiktok": "https://tiktok.com/",
+    "youtube": ""
+  },
+  "hero": {
+    "judul": "Dari Kebun Warga untuk Meja Makan Anda",
+    "deskripsi": "Kami menanam sayur, buah, dan bibit berkualitas dengan cara yang ramah lingkungan. Pesan langsung dari petani, lebih segar dan harga bersahabat.",
+    "gambar": "images/uploads/hero.svg",
+    "tombol": "Lihat Hasil Tani"
+  },
+  "keunggulan": [
+    { "judul": "Panen Segar Setiap Hari", "deskripsi": "Dipetik pagi, siap dikirim di hari yang sama.", "ikon": "sprout" },
+    { "judul": "Ramah Lingkungan", "deskripsi": "Mengutamakan pupuk organik dan kompos buatan sendiri.", "ikon": "leaf" },
+    { "judul": "Harga Langsung Petani", "deskripsi": "Tanpa perantara, adil untuk petani dan pembeli.", "ikon": "basket" },
+    { "judul": "Pelatihan Bertani", "deskripsi": "Terbuka untuk warga yang ingin belajar berkebun.", "ikon": "users" }
+  ],
+  "sambutan": {
+    "nama": "Bapak Slamet Riyadi",
+    "jabatan": "Ketua Kelompok Tani",
+    "kutipan": "Bertani bukan hanya soal panen, tapi soal kebersamaan dan menjaga lingkungan untuk anak cucu.",
+    "foto": "images/uploads/ketua.svg"
+  },
+  "tentang": {
+    "judul": "Tumbuh Bersama Warga Sejak 2015",
+    "deskripsi": "Kelompok Tani Tunas Harapan berawal dari beberapa warga yang memanfaatkan lahan kosong di lingkungan kampung. Kini kami mengelola kebun bersama, rumah bibit, dan unit pengolahan hasil panen yang melibatkan puluhan anggota.",
+    "visi": "Menjadi kelompok tani mandiri yang menghasilkan pangan sehat dan menyejahterakan anggota.",
+    "misi": [
+      "Meningkatkan produktivitas lahan dengan cara bertani yang berkelanjutan",
+      "Memperluas pemasaran hasil tani secara langsung dan digital",
+      "Mengajak generasi muda kembali tertarik pada pertanian"
+    ],
+    "gambar": "images/uploads/tentang.svg",
+    "gambar1": "images/uploads/kebun-1.svg",
+    "gambar2": "images/uploads/kebun-2.svg"
+  },
+  "statistik": [
+    { "angka": "10+", "label": "Tahun Berdiri" },
+    { "angka": "35", "label": "Anggota Aktif" },
+    { "angka": "2 ha", "label": "Lahan Dikelola" },
+    { "angka": "20+", "label": "Jenis Komoditas" }
+  ],
+  "cta": {
+    "judul": "Butuh Sayur Segar untuk Rumah atau Usaha Anda?",
+    "deskripsi": "Kami melayani pesanan rumah tangga, warung, katering, hingga acara. Hubungi kami untuk harga grosir.",
+    "tombol": "Pesan via WhatsApp",
+    "gambarKiri": "images/uploads/kebun-1.svg",
+    "gambarKanan": "images/uploads/kebun-2.svg"
+  }
+}
