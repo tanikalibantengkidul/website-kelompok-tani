@@ -1,9 +1,17 @@
 {
-  "jumlahLainnya": "",
   "items": [
-    { "nama": "Kelurahan Kalibanteng Kidul", "logo": "", "link": "" },
-    { "nama": "Pengurus RW 03", "logo": "", "link": "" },
-    { "nama": "Warga RW 03", "logo": "", "link": "" },
-    { "nama": "Kelompok KKN Kalibanteng Kidul", "logo": "", "link": "" }
+    {
+      "nama": "Kelurahan Kalibanteng Kidul"
+    },
+    {
+      "nama": "Pengurus RW 03"
+    },
+    {
+      "nama": "Warga RW 03"
+    },
+    {
+      "nama": "Kelompok KKN Kalibanteng Kidul",
+      "logo": "images/uploads/logo-kkn-ppm-kalibanteng-kidul.png"
+    }
   ]
 }
