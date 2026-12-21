@@ -285,20 +285,6 @@ function renderHome(D) {
 
   // lompat ke bagian (#tentang, #kontak) setelah isi selesai dimuat
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
-
-  // Peta Google digambar sesuai ukuran saat pertama dimuat. Kalau lebar layar
-  // berubah (HP diputar, jendela diperkecil), muat ulang supaya peta tetap penuh.
-  const peta = $('.map-card iframe');
-  let lebarAwal = peta?.clientWidth;
-  let jeda;
-  window.addEventListener('resize', () => {
-    clearTimeout(jeda);
-    jeda = setTimeout(() => {
-      if (!peta || Math.abs(peta.clientWidth - lebarAwal) < 40) return;
-      lebarAwal = peta.clientWidth;
-      peta.src = peta.src;
-    }, 500);
-  });
 }
 
 /* ---------- Halaman: Katalog ---------- */
