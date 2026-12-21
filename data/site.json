@@ -4,15 +4,14 @@
   "tagline": "Hasil tani segar langsung dari kebun warga",
   "logo": "images/uploads/logo.svg",
   "alamat": "Jl. Contoh No. 12, Kalibanteng Kidul, Semarang Barat, Kota Semarang",
-  "email": "kelompoktani.tunasharapan@gmail.com",
+  "email": "kelompoktanikalibantengkidul@gmail.com",
   "whatsapp": "6281234567890",
   "jamLayanan": "Senin – Sabtu, 07.00 – 16.00 WIB",
   "mapsEmbed": "https://www.google.com/maps?q=Kalibanteng+Kidul,+Semarang+Barat&output=embed",
   "sosmed": {
     "instagram": "https://instagram.com/",
     "facebook": "https://facebook.com/",
-    "tiktok": "https://tiktok.com/",
-    "youtube": ""
+    "tiktok": "https://tiktok.com/"
   },
   "hero": {
     "judul": "Dari Kebun Warga untuk Meja Makan Anda",
@@ -21,10 +20,26 @@
     "tombol": "Lihat Hasil Tani"
   },
   "keunggulan": [
-    { "judul": "Panen Segar Setiap Hari", "deskripsi": "Dipetik pagi, siap dikirim di hari yang sama.", "ikon": "sprout" },
-    { "judul": "Ramah Lingkungan", "deskripsi": "Mengutamakan pupuk organik dan kompos buatan sendiri.", "ikon": "leaf" },
-    { "judul": "Harga Langsung Petani", "deskripsi": "Tanpa perantara, adil untuk petani dan pembeli.", "ikon": "basket" },
-    { "judul": "Pelatihan Bertani", "deskripsi": "Terbuka untuk warga yang ingin belajar berkebun.", "ikon": "users" }
+    {
+      "judul": "Panen Segar Setiap Hari",
+      "deskripsi": "Dipetik pagi, siap dikirim di hari yang sama.",
+      "ikon": "sprout"
+    },
+    {
+      "judul": "Ramah Lingkungan",
+      "deskripsi": "Mengutamakan pupuk organik dan kompos buatan sendiri.",
+      "ikon": "leaf"
+    },
+    {
+      "judul": "Harga Langsung Petani",
+      "deskripsi": "Tanpa perantara, adil untuk petani dan pembeli.",
+      "ikon": "basket"
+    },
+    {
+      "judul": "Pelatihan Bertani",
+      "deskripsi": "Terbuka untuk warga yang ingin belajar berkebun.",
+      "ikon": "users"
+    }
   ],
   "sambutan": {
     "nama": "Bapak Slamet Riyadi",
@@ -46,10 +61,22 @@
     "gambar2": "images/uploads/kebun-2.svg"
   },
   "statistik": [
-    { "angka": "10+", "label": "Tahun Berdiri" },
-    { "angka": "35", "label": "Anggota Aktif" },
-    { "angka": "2 ha", "label": "Lahan Dikelola" },
-    { "angka": "20+", "label": "Jenis Komoditas" }
+    {
+      "angka": "10+",
+      "label": "Tahun Berdiri"
+    },
+    {
+      "angka": "35",
+      "label": "Anggota Aktif"
+    },
+    {
+      "angka": "2 ha",
+      "label": "Lahan Dikelola"
+    },
+    {
+      "angka": "20+",
+      "label": "Jenis Komoditas"
+    }
   ],
   "cta": {
     "judul": "Butuh Sayur Segar untuk Rumah atau Usaha Anda?",
