@@ -1,12 +1,92 @@
 {
   "items": [
-    { "nama": "Bayam Hijau", "kategori": "Sayuran", "harga": "Rp5.000", "satuan": "ikat", "musim": "Sepanjang tahun", "deskripsi": "Bayam segar dipetik pagi hari, daun lebar dan lembut.", "gambar": "images/uploads/produk-bayam.svg", "tersedia": true, "unggulan": true },
-    { "nama": "Cabai Rawit", "kategori": "Sayuran", "harga": "Rp45.000", "satuan": "kg", "musim": "Mei – Oktober", "deskripsi": "Cabai rawit pedas mantap, cocok untuk warung dan rumah makan.", "gambar": "images/uploads/produk-cabai.svg", "tersedia": true, "unggulan": true },
-    { "nama": "Tomat Merah", "kategori": "Sayuran", "harga": "Rp12.000", "satuan": "kg", "musim": "Sepanjang tahun", "deskripsi": "Tomat matang pohon, segar untuk sambal maupun jus.", "gambar": "images/uploads/produk-tomat.svg", "tersedia": true, "unggulan": true },
-    { "nama": "Pepaya California", "kategori": "Buah", "harga": "Rp9.000", "satuan": "kg", "musim": "Sepanjang tahun", "deskripsi": "Daging buah tebal, manis, dan berwarna oranye cerah.", "gambar": "images/uploads/produk-pepaya.svg", "tersedia": true, "unggulan": true },
-    { "nama": "Bibit Cabai Siap Tanam", "kategori": "Bibit", "harga": "Rp1.500", "satuan": "polybag", "musim": "Sepanjang tahun", "deskripsi": "Bibit umur 3–4 minggu, sehat dan siap dipindah ke pot atau lahan.", "gambar": "images/uploads/produk-bibit.svg", "tersedia": true, "unggulan": true },
-    { "nama": "Keripik Bayam", "kategori": "Olahan", "harga": "Rp15.000", "satuan": "bungkus", "musim": "Sepanjang tahun", "deskripsi": "Camilan renyah produksi ibu-ibu anggota kelompok tani.", "gambar": "images/uploads/produk-keripik.svg", "tersedia": true, "unggulan": true },
-    { "nama": "Kangkung", "kategori": "Sayuran", "harga": "Rp4.000", "satuan": "ikat", "musim": "Sepanjang tahun", "deskripsi": "Kangkung darat batang renyah, cocok untuk tumis.", "gambar": "images/uploads/produk-kangkung.svg", "tersedia": true, "unggulan": false },
-    { "nama": "Kompos Organik", "kategori": "Lainnya", "harga": "Rp10.000", "satuan": "karung 5 kg", "musim": "Sepanjang tahun", "deskripsi": "Kompos dari sisa tanaman dan kotoran ternak, matang sempurna.", "gambar": "images/uploads/produk-kompos.svg", "tersedia": false, "unggulan": false }
+    {
+      "nama": "Bayam Hijau",
+      "kategori": "Sayuran",
+      "harga": "Rp10.000",
+      "satuan": "ikat",
+      "musim": "Sepanjang tahun",
+      "deskripsi": "Bayam segar dipetik pagi hari, daun lebar dan lembut.",
+      "gambar": "images/uploads/produk-bayam.svg",
+      "tersedia": true,
+      "unggulan": true
+    },
+    {
+      "nama": "Cabai Rawit",
+      "kategori": "Sayuran",
+      "harga": "Rp65.000",
+      "satuan": "kg",
+      "musim": "Mei – Oktober",
+      "deskripsi": "Cabai rawit pedas mantap, cocok untuk warung dan rumah makan.",
+      "gambar": "images/uploads/produk-cabai.svg",
+      "tersedia": true,
+      "unggulan": true
+    },
+    {
+      "nama": "Tomat Merah",
+      "kategori": "Sayuran",
+      "harga": "Rp12.000",
+      "satuan": "kg",
+      "musim": "Sepanjang tahun",
+      "deskripsi": "Tomat matang pohon, segar untuk sambal maupun jus.",
+      "gambar": "images/uploads/produk-tomat.svg",
+      "tersedia": true,
+      "unggulan": true
+    },
+    {
+      "nama": "Pepaya California",
+      "kategori": "Buah",
+      "harga": "Rp9.000",
+      "satuan": "kg",
+      "musim": "Sepanjang tahun",
+      "deskripsi": "Daging buah tebal, manis, dan berwarna oranye cerah.",
+      "gambar": "images/uploads/produk-pepaya.svg",
+      "tersedia": true,
+      "unggulan": true
+    },
+    {
+      "nama": "Bibit Cabai Siap Tanam",
+      "kategori": "Bibit",
+      "harga": "Rp1.500",
+      "satuan": "polybag",
+      "musim": "Sepanjang tahun",
+      "deskripsi": "Bibit umur 3–4 minggu, sehat dan siap dipindah ke pot atau lahan.",
+      "gambar": "images/uploads/produk-bibit.svg",
+      "tersedia": true,
+      "unggulan": true
+    },
+    {
+      "nama": "Keripik Bayam",
+      "kategori": "Olahan",
+      "harga": "Rp15.000",
+      "satuan": "bungkus",
+      "musim": "Sepanjang tahun",
+      "deskripsi": "Camilan renyah produksi ibu-ibu anggota kelompok tani.",
+      "gambar": "images/uploads/produk-keripik.svg",
+      "tersedia": true,
+      "unggulan": true
+    },
+    {
+      "nama": "Kangkung",
+      "kategori": "Sayuran",
+      "harga": "Rp4.000",
+      "satuan": "ikat",
+      "musim": "Sepanjang tahun",
+      "deskripsi": "Kangkung darat batang renyah, cocok untuk tumis.",
+      "gambar": "images/uploads/produk-kangkung.svg",
+      "tersedia": true,
+      "unggulan": false
+    },
+    {
+      "nama": "Kompos Organik",
+      "kategori": "Lainnya",
+      "harga": "Rp10.000",
+      "satuan": "karung 5 kg",
+      "musim": "Sepanjang tahun",
+      "deskripsi": "Kompos dari sisa tanaman dan kotoran ternak, matang sempurna.",
+      "gambar": "images/uploads/produk-kompos.svg",
+      "tersedia": false,
+      "unggulan": false
+    }
   ]
 }
