@@ -110,7 +110,7 @@ content:
         type: object
         list: true
         fields:
-          - { name: nama, label: Nama mitra, type: string }
+          - { name: nama, label: 'Nama mitra (tampil di bawah logo)', type: string }
           - { name: logo, label: Logo (boleh kosong), type: image }
           - { name: link, label: Link website (boleh kosong), type: string }
 

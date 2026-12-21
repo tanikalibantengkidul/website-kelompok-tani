@@ -199,7 +199,8 @@ function renderHome(D) {
       <p class="lead">Kami bekerja sama dengan berbagai pihak untuk meningkatkan kualitas hasil tani, pelatihan anggota, dan pemasaran.</p>
       <div class="partner-logos">
         ${D.mitra.items.map((m) => {
-          const isi = m.logo ? `<img src="${img(m.logo)}" alt="${esc(m.nama)}">` : `<span class="partner-mark">${esc(inisial(m.nama))}</span>${esc(m.nama)}`;
+          const tanda = m.logo ? `<img src="${img(m.logo)}" alt="" loading="lazy">` : `<span class="partner-mark">${esc(inisial(m.nama))}</span>`;
+          const isi = `${tanda}<span class="partner-name">${esc(m.nama)}</span>`;
           return m.link ? `<a class="partner-logo" href="${esc(m.link)}" target="_blank" rel="noopener">${isi}</a>` : `<div class="partner-logo">${isi}</div>`;
         }).join('')}
         ${D.mitra.jumlahLainnya ? `<div class="partner-logo partner-more"><strong>${esc(D.mitra.jumlahLainnya)}</strong><span>Mitra lainnya</span></div>` : ''}
@@ -284,6 +285,20 @@ function renderHome(D) {
 
   // lompat ke bagian (#tentang, #kontak) setelah isi selesai dimuat
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+
+  // Peta Google digambar sesuai ukuran saat pertama dimuat. Kalau lebar layar
+  // berubah (HP diputar, jendela diperkecil), muat ulang supaya peta tetap penuh.
+  const peta = $('.map-card iframe');
+  let lebarAwal = peta?.clientWidth;
+  let jeda;
+  window.addEventListener('resize', () => {
+    clearTimeout(jeda);
+    jeda = setTimeout(() => {
+      if (!peta || Math.abs(peta.clientWidth - lebarAwal) < 40) return;
+      lebarAwal = peta.clientWidth;
+      peta.src = peta.src;
+    }, 500);
+  });
 }
 
 /* ---------- Halaman: Katalog ---------- */
